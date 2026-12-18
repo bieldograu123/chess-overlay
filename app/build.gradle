@@ -30,6 +30,10 @@ android {
     packagingOptions {
         jniLibs { useLegacyPackaging = true }
     }
+
+    androidResources {
+        noCompress "stockfish"
+    }
 }
 
 dependencies {
